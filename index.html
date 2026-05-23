@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>ezWise AI</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>ezWise AI</h1>
+
+<p>Smart Money. Safer Future.</p>
+
+<div class="card">
+
+<h2>ScamShield AI</h2>
+
+<textarea
+id="message"
+placeholder="Paste suspicious SMS or WhatsApp message">
+</textarea>
+
+<button onclick="checkScam()">
+Check Message
+</button>
+
+<p id="scamResult"></p>
+
+</div>
+
+<div class="card">
+
+<h2>Budget Coach</h2>
+
+<input
+id="budget"
+type="number"
+placeholder="Monthly Budget">
+
+<input
+id="spending"
+type="number"
+placeholder="Current Spending">
+
+<button onclick="checkBudget()">
+
+Analyze Spending
+
+</button>
+
+<p id="budgetResult"></p>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
